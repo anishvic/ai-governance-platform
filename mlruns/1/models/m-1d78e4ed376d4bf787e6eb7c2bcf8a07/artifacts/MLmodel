@@ -1,0 +1,23 @@
+artifact_path: file:///D:/Projects/ai-governance-platform/mlruns/1/models/m-1d78e4ed376d4bf787e6eb7c2bcf8a07/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.5
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.11.1
+model_id: m-1d78e4ed376d4bf787e6eb7c2bcf8a07
+model_size_bytes: 11130832
+model_uuid: m-1d78e4ed376d4bf787e6eb7c2bcf8a07
+prompts: null
+run_id: e4ec2dcdb3784feb8062b6224913d689
+utc_time_created: '2026-05-04 19:53:58.384408'

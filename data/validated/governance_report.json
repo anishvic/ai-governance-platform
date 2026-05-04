@@ -1,0 +1,44 @@
+{
+  "bias_audit": {
+    "gender_1": {
+      "accuracy": 0.8577,
+      "predicted_default_rate": 0.002
+    },
+    "gender_2": {
+      "accuracy": 0.8219,
+      "predicted_default_rate": 0.0162
+    }
+  },
+  "sr117_compliance": {
+    "checks": {
+      "model_type_documented": true,
+      "training_data_documented": true,
+      "validation_performed": true,
+      "performance_metrics_logged": true,
+      "model_limitations_noted": true,
+      "owner_assigned": true
+    },
+    "score": 100.0
+  },
+  "eu_ai_act": {
+    "model_purpose": "Credit default prediction",
+    "risk_tier": "High Risk",
+    "reason": "Used in financial decisions affecting individuals",
+    "requirements": [
+      "Human oversight required",
+      "Explainability mandatory",
+      "Bias monitoring required",
+      "Audit trail required"
+    ]
+  },
+  "shap_importance": {
+    "pay_status": 0.06899932370990934,
+    "credit_limit": 0.03152948276641234,
+    "pay_amount": 0.019903969072639704,
+    "bill_amount": 0.01825183855813044,
+    "age": 0.014532622371523576,
+    "marriage": 0.01219379833616788,
+    "education": 0.009313783894389438,
+    "gender": 0.008227852290965475
+  }
+}

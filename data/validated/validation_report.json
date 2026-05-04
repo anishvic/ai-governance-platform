@@ -1,0 +1,38 @@
+{
+  "total_checks": 6,
+  "passed": 6,
+  "failed": 0,
+  "score": 100.0,
+  "results": [
+    {
+      "check": "No missing values",
+      "status": "PASS",
+      "detail": "0 missing values found"
+    },
+    {
+      "check": "Minimum row count",
+      "status": "PASS",
+      "detail": "5000 rows found"
+    },
+    {
+      "check": "Age in valid range",
+      "status": "PASS",
+      "detail": "Min age: 21, Max age: 74"
+    },
+    {
+      "check": "Credit limit positive",
+      "status": "PASS",
+      "detail": "Min credit limit: 10000"
+    },
+    {
+      "check": "Target is binary",
+      "status": "PASS",
+      "detail": "Unique values: [1, 0]"
+    },
+    {
+      "check": "Default rate realistic",
+      "status": "PASS",
+      "detail": "Default rate: 15.44%"
+    }
+  ]
+}

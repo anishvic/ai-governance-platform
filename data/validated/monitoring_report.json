@@ -1,0 +1,61 @@
+{
+  "current_accuracy": 0.84,
+  "performance_ok": true,
+  "drifted_features": [
+    "age",
+    "credit_limit",
+    "bill_amount",
+    "pay_amount"
+  ],
+  "drift_details": {
+    "age": {
+      "reference_mean": 47.6377,
+      "new_mean": 59.956,
+      "shift_pct": 25.86,
+      "drifted": true
+    },
+    "gender": {
+      "reference_mean": 1.506,
+      "new_mean": 1.542,
+      "shift_pct": 2.39,
+      "drifted": false
+    },
+    "credit_limit": {
+      "reference_mean": 76155.0,
+      "new_mean": 26340.0,
+      "shift_pct": 65.41,
+      "drifted": true
+    },
+    "education": {
+      "reference_mean": 2.5205,
+      "new_mean": 2.482,
+      "shift_pct": 1.53,
+      "drifted": false
+    },
+    "marriage": {
+      "reference_mean": 2.0008,
+      "new_mean": 2.038,
+      "shift_pct": 1.86,
+      "drifted": false
+    },
+    "pay_status": {
+      "reference_mean": 0.9925,
+      "new_mean": 0.984,
+      "shift_pct": 0.86,
+      "drifted": false
+    },
+    "bill_amount": {
+      "reference_mean": 24621.2565,
+      "new_mean": 55392.838,
+      "shift_pct": 124.98,
+      "drifted": true
+    },
+    "pay_amount": {
+      "reference_mean": 10071.318,
+      "new_mean": 2530.534,
+      "shift_pct": 74.87,
+      "drifted": true
+    }
+  },
+  "alert": true
+}

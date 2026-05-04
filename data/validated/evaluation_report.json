@@ -1,0 +1,21 @@
+{
+  "best_model": "Random Forest",
+  "results": {
+    "Logistic Regression": {
+      "accuracy": 0.845,
+      "auc": 0.6318
+    },
+    "Random Forest": {
+      "accuracy": 0.839,
+      "auc": 0.6387
+    },
+    "XGBoost": {
+      "accuracy": 0.807,
+      "auc": 0.6037
+    },
+    "LightGBM": {
+      "accuracy": 0.829,
+      "auc": 0.6331
+    }
+  }
+}
